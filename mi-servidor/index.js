@@ -45,7 +45,7 @@ app.post('/productos', (req, res) => {
     return res.status(400).json({ error: 'Nombre es requerido y debe ser una cadena de texto' });
   }
   if(precio == null || typeof precio !== 'number' || precio < 0){
-    return res.status(400).json({ error: 'Precio es requerido y debe ser un número positivo' });
+    return res.status(400).json({ error: 'Precio es obligatorio y debe ser un número positivo' });
   }
   const nuevoProducto = {
     id: productos.length + 1,
