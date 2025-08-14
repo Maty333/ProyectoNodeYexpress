@@ -81,7 +81,7 @@ app.delete('/productos/:id', (req, res) => {
     return res.status(404).json({ error: 'Producto no encontrado' });
   }
   const eliminado = productos.splice(index, 1);
-  res.json({ message: 'Producto eliminado', producto: eliminado[0] });
+  res.json({ message: 'Producto borrado', producto: eliminado[0] });
 });
 
 // levantar el servidor
