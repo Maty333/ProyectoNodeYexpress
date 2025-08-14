@@ -42,7 +42,7 @@ app.get('/productos/:id', (req, res) =>{
 app.post('/productos', (req, res) => {
   const {nombre, precio} = req.body;
   if(!nombre || typeof nombre !== 'string'){
-    return res.status(400).json({ error: 'Nombre es requerido y debe ser una cadena de texto' });
+    return res.status(400).json({ error: 'Nombre es obligatorio y debe ser un texto' });
   }
   if(precio == null || typeof precio !== 'number' || precio < 0){
     return res.status(400).json({ error: 'Precio es obligatorio y debe ser un número positivo' });
